@@ -5,8 +5,6 @@ defmodule VCNL4040.State do
   @default_sample_interval 1000
   @default_buffer_size 9
 
-  require Logger
-
   defstruct i2c_bus: nil,
             notify_pid: nil,
             valid?: false,
