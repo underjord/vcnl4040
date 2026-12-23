@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.9
+
+Remove an unused `require Logger` that produced a compile warning on Elixir 1.20.
+
+Update dependencies.
+
 ## v0.1.8
 
 Loosen version constraint on circular_buffer to allow 1.x.
